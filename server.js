@@ -150,7 +150,7 @@ app.get(`/api/getQueries/:page`, async (req, res) => {
 	*/
     console.error(`Logging`)
     console.error(`x-functions-key : ${AZURE_FUNCTION_KEY}`)
-	console.error(`${full_url}/api/getQueries/${page}`);
+	console.error(`${full_url}/api/getQueries/${req.params.page}`);
     const page = req.params.page; // Will be "1"
     console.log(`page is : ${page}`);
     const response = await fetch(`${full_url}/api/getQueries/${page}`, {
